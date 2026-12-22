@@ -49,7 +49,7 @@ export function get(mom, unit) {
 export function set(mom, unit, value) {
     var d, isUTC, year, month, date;
 
-    if (!mom.isValid() || isNaN(value)) {
+    if (!mom.isValid() || Number.isNaN(Number(value))) {
         return;
     }
 
