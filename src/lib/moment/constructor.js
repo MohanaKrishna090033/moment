@@ -60,7 +60,7 @@ export function copyConfig(to, from) {
 // Moment prototype object
 export function Moment(config) {
     copyConfig(this, config);
-    this._d = new Date(config._d != null ? config._d.getTime() : NaN);
+    this._d = new Date(config._d != null ? config._d.getTime() : Number.NaN);
     if (!this.isValid()) {
         this._d = new Date(NaN);
     }
